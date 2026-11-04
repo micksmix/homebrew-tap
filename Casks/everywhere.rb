@@ -1,6 +1,6 @@
 cask "everywhere" do
-  version "1.11.0"
-  sha256 "44da931763b6126cf8c7a4805c38d7c672e05f91353b6cd0388300ae2b05e360"
+  version "1.12.1"
+  sha256 "0501d4ab60be5f27f0d977d31dbfdafe8702ced796d6c7b7cdcc6019af93b2c9"
 
   url "https://github.com/micksmix/everywhere/releases/download/v#{version}/Everywhere-#{version}.zip"
   name "Everywhere"
